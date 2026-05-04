@@ -233,5 +233,5 @@ docs: add README and Big-O analysis document
 
 ## 👥 Autores
 
-Universidad Regional de Guatemala — Administracion en Sistemas Informáticos  
+Administracion en Sistemas Informáticos  
 Curso: Estructura de Datos
